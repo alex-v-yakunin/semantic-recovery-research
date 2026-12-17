@@ -9,25 +9,6 @@ Phase 1 — Broad Landscape: map scientific foundations, methods, representation
 
 Phase 2 — Focused Investigation: select semantic domains and legacy technologies based on evidence from Phase 1; examine correctness guarantees, scalability, industrial applicability and specific gaps. CA Gen and COBOL are candidate cases, not mandatory boundaries.
 
-### Research Workflow
-
-```mermaid
-flowchart TD
-    B["Broad landscape"] --> F["Focused investigation"]
-    F --> C["Capability assessment"]
-    C --> G["Gap analysis"]
-    G --> D["Evidence-based R&D decision"]
-    G -. "Additional evidence needed" .-> F
-    F -. "Scope refinement" .-> B
-    D --> A["Adopt"]
-    D --> I["Integrate"]
-    D --> X["Extend"]
-    D --> N["Invent"]
-    D --> W["Defer"]
-```
-
-The workflow is iterative. Decisions are scoped to individual capabilities or problems and may coexist; insufficient evidence can justify deferral.
-
 ## Research dimensions
 Investigate semantic coverage, correctness, completeness, automation, formalization, machine interpretability, analyzability, transformability, verifiability, scalability and traceability as research dimensions, not maturity levels or universal requirements. Coverage describes the semantic domains addressed; correctness concerns correspondence to actual semantics; completeness concerns the extent of recovery within a declared scope and reference property set. Automation records required human effort; traceability links recovered properties to implementation and evidence. Record unknowns rather than infer guarantees. Do not assume a single representation is needed for transformation and verification.
 

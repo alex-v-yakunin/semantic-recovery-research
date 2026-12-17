@@ -25,42 +25,12 @@ Determine whether new methods, technologies, or integrated solutions are needed 
 - RQ7: What scientific and engineering problems remain unresolved?
 - RQ8: Which unresolved problems represent promising R&D opportunities?
 
-### Research Conceptual Model
-
-```mermaid
-flowchart TD
-    D["Semantic domains"] --> C["Recovery capability"]
-    M["Recovery methods"] --> C
-    R["Semantic representations"] --> C
-    T["Tools and technologies"] --> C
-    E["Available evidence"] --> A["Capability assessment"]
-    C --> A
-    A --> S["Supported capabilities"]
-    A --> L["Demonstrated limitations"]
-    A --> U["Evidence gaps"]
-```
-
-Conceptual relationships, not a validated taxonomy or a prescribed architecture. Evidence gaps are not necessarily capability gaps.
-
 ## Scope
 Legacy software, including mainframe and distributed applications; computational, data, state, business-rule, transactional, interaction, error and temporal/concurrency semantics. The primary scope includes recovery methods, representations and verification of recovery correctness. Transformation and equivalence verification are downstream consumers and sources of requirements; designing their engines is outside the initial scope. No particular architecture or semantic representation is assumed.
 
 ### Research Context and Boundaries
 
-```mermaid
-flowchart TD
-    S["Implementation artifacts"] --> R
-    O["Runtime observations"] --> R
-    E["Environmental and domain knowledge"] --> R
-    subgraph Scope["Primary research scope"]
-        R["Semantic recovery"] --> P["Recovered semantic representations"]
-        P --> C["Assessment of recovery correctness and completeness"]
-    end
-    P --> T["Software transformation"]
-    P --> V["Equivalence verification"]
-    T -. "Requirements" .-> R
-    V -. "Requirements" .-> R
-```
+![Research context: legacy system evidence informs semantic recovery, whose representations may support transformation and equivalence verification.](assets/research-context.svg)
 
 The diagram illustrates potential downstream uses, not mandatory processing stages. Different representations may serve different uses; recovery correctness does not itself establish target-system equivalence.
 

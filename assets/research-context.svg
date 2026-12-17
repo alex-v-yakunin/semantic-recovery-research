@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="510" viewBox="0 0 960 510" role="img" aria-labelledby="title desc">
+<title id="title">Semantic recovery research context</title><desc id="desc">Legacy implementation, behavior and environment inform semantic recovery. Recovered representations may support transformation and equivalence verification.</desc>
+<rect width="960" height="510" rx="16" fill="#ffffff"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="48" y="42" font-size="12" font-weight="700" letter-spacing="2.5" fill="#64748b">RESEARCH CONTEXT</text>
+<text x="48" y="76" font-size="29" font-weight="700" fill="#172334">Semantic Recovery</text>
+<rect x="48" y="98" width="864" height="76" rx="8" fill="#f1f5f9"/>
+<text x="480" y="128" text-anchor="middle" font-size="20" font-weight="700" fill="#334155">Legacy Software System</text>
+<text x="480" y="151" text-anchor="middle" font-size="15" fill="#526176">Implementation artifacts · Runtime behavior · Environment</text>
+<path d="M480 174 V199 m-6 -7 6 7 6 -7" fill="none" stroke="#8292a5" stroke-width="2"/>
+<rect x="48" y="207" width="864" height="150" rx="9" fill="#153d48"/>
+<text x="70" y="231" font-size="11" font-weight="700" letter-spacing="2" fill="#a9dcda">PRIMARY RESEARCH SCOPE</text>
+<text x="480" y="265" text-anchor="middle" font-size="24" font-weight="700" fill="#ffffff">Semantic Recovery</text>
+<text x="480" y="290" text-anchor="middle" font-size="15" fill="#d2e5e8">Methods · Representations · Evidence and guarantees</text>
+<path d="M72 305 H888" stroke="#ffffff" opacity=".23"/>
+<text x="480" y="332" text-anchor="middle" font-size="17" fill="#ffffff">Recovered software semantics</text>
+<path d="M480 357 V385 H258 V408 M480 385 H702 V408" stroke="#8292a5" stroke-width="2" fill="none" stroke-dasharray="5 4"/>
+<rect x="413" y="371" width="134" height="25" rx="4" fill="#ffffff"/>
+<text x="480" y="388" text-anchor="middle" font-size="12" fill="#526176">Potential uses</text>
+<rect x="48" y="410" width="420" height="57" rx="7" stroke="#cbd5e1" fill="#ffffff"/>
+<rect x="492" y="410" width="420" height="57" rx="7" stroke="#cbd5e1" fill="#ffffff"/>
+<text x="258" y="445" text-anchor="middle" font-size="19" font-weight="600" fill="#334155">Transformation</text>
+<text x="702" y="445" text-anchor="middle" font-size="19" font-weight="600" fill="#334155">Equivalence Verification</text>
+<text x="480" y="490" text-anchor="middle" font-size="12" fill="#64748b">Conceptual context, not a prescribed architecture or mandatory pipeline.</text>
+</g></svg>
