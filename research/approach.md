@@ -4,4 +4,4 @@ The README is authoritative for goal, scope and research questions. Investigate 
 
 First deliverable: State of the Art Report. Progress from scientific foundations to methods, representations, tools, demonstrated capabilities, limitations and candidate R&D opportunities. Experiments follow evidence-backed hypotheses. Do not claim systematic or exhaustive coverage until the actual search supports it.
 
-Prior governance documents in 00-governance and assessment drafts in 01-foundations are retained for reference. Their mandatory pilot, sprint acceptance and foundation release gates are superseded. Use the existing assessment rubric only where useful; refine it when real evidence exposes ambiguity. No new governance artifact without a concrete research need.
+Superseded governance documents remain in Git history. Refine assessment criteria only when actual research requires it.

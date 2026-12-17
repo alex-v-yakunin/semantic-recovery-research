@@ -24,12 +24,12 @@ Legacy software, including mainframe and distributed applications; computational
 
 ## Working material
 - [Research approach](research/approach.md)
-- [Literature and evidence](02-literature/)
-- [Capability matrix](03-capabilities/capability-matrix.csv)
-- [Gap register](04-gaps/gap-register.csv)
+- [Literature and evidence](literature/)
+- [Capability matrix](capabilities/capability-matrix.csv)
+- [Gap register](gaps/gap-register.csv)
 - [Contribution guidelines](CONTRIBUTING.md)
 
 ## Status
-Research-first reset. Begin literature investigation now; no mandatory foundation release or further governance sprint. Existing governance and foundation documents are retained as historical or optional reference material, not entry gates. No validated research findings yet.
+Research-first reset. Begin literature investigation now; no mandatory foundation release or further governance sprint. Superseded governance documents remain in Git history. No validated research findings yet.
 
 Public repository: use licensed public or synthetic material only; never publish confidential client or employer assets.
