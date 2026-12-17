@@ -1,5 +1,5 @@
 # Research Foundation Sprint
-Status: Implementation pending verification and human acceptance
+Status: Remediation prepared; pilot calibration and human acceptance pending
 
 Goal: establish a traceable, reproducible foundation for semantic recovery research.
 
@@ -14,3 +14,5 @@ Goal: establish a traceable, reproducible foundation for semantic recovery resea
 | F10 | Human–AI workflow | Review responsibilities explicit |
 
 Definition of done: files verified in repository, links checked, human approval, pilot search and rubric calibration recorded. No research findings claimed. Release v0.1.0 only after acceptance. Licensing selection remains owner decision.
+
+See [baseline review](../reviews/baseline-review-001.md) for remaining gates.

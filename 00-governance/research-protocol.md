@@ -1,5 +1,5 @@
 # Research Protocol
-Version: 0.1 | Status: Proposed
+Version: 0.2 | Status: Proposed
 
 ## Design
 Begin with a systematic mapping study; follow with focused systematic reviews and multivocal review of industrial and open-source evidence. Use experiments to test selected claims. Do not label the review exhaustive unless search coverage supports that claim.
@@ -14,7 +14,7 @@ Include work with a concrete recovery method, representation, evaluation or rele
 Assign stable source IDs. Record bibliographic metadata, DOI/URL, version, source type, method, inputs, outputs, semantic scope, assumptions, guarantees, scale, evaluation design, limitations and exact page/section evidence. Separate author claims from independently reproduced findings. Mark unknown values explicitly.
 
 ## Assessment
-For each method/tool assess semantic domain, granularity, automation, formalization, soundness, completeness, composability, traceability, scalability, language support and verification readiness. Use ordinal capability labels: unsupported, limited, partial, demonstrated; use unknown separately. Record scope and evidence for each rating; do not aggregate into an arbitrary overall score. Assess evidence strength separately: theoretical result, prototype, benchmark, industrial evidence, or unverified claim. These categories are not a universal ranking.
+For each method/tool assess semantic domain, granularity, automation, formalization, soundness, completeness, composability, traceability, scalability, language support and verification readiness. Use the normative [Capability Assessment Framework](../01-foundations/capability-assessment-framework.md): none, partial, full, unknown, not_applicable. Define requirements and scope before rating. Record scope and evidence for each rating; do not aggregate into an arbitrary overall score. Assess evidence strength separately: theoretical result, prototype, benchmark, industrial evidence, or unverified claim. These categories are not a universal ranking.
 
 ## Gap validation
 Record gap ID, capability, expected outcome, observed limitation, sources, counterevidence, scope, confidence and potential impact. Distinguish fundamental limits, engineering limits, integration gaps and evidence gaps. A missing search result is not proof of absence.
@@ -24,3 +24,6 @@ Predefine hypothesis, corpus, reference semantics, baselines, metrics, environme
 
 ## Quality and change control
 Verify citations against primary sources; do not invent references. Record protocol amendments with rationale and date. Human approval is required before treating AI-generated conclusions as validated. Report access bias, publication bias and single-reviewer limitations.
+
+## Pilot and data management
+Follow the [pilot protocol](../02-literature/pilot-search-protocol.md) and [data dictionary](../02-literature/data-dictionary.md). Freeze the protocol only after pilot calibration and human approval. Pilot evidence remains provisional until reviewed.

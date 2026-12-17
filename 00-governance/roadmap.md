@@ -1,11 +1,11 @@
 # Research Roadmap
-Version: 0.1 | Status: Proposed
+Version: 0.2 | Status: Proposed
 
 The initial 12-week cycle is indicative, subject to available capacity and evidence access.
 
 | Phase | Weeks | Deliverables | Exit criteria |
 |---|---|---|---|
-| Design | 1 | Charter, questions, protocol | Human approval |
+| Foundation and calibration | 1 | Charter, questions, protocol, foundation sprint, pilot search | Human approval and calibrated rubric |
 | Mapping | 2–4 | Search log, evidence register, taxonomy | Screening documented |
 | Assessment | 3–6 | Method/tool/representation catalogs, capability matrix | Ratings traceable to evidence |
 | Gap analysis | 5–7 | Gap catalog, opportunity assessment | Counterevidence considered |
@@ -20,4 +20,4 @@ The initial 12-week cycle is indicative, subject to available capacity and evide
 - G4: decide whether to pursue integration, new algorithms, or no further development.
 
 ## Next action
-Review and approve the initial governance artifacts; then establish the search log and run a pilot search to calibrate terminology and inclusion criteria.
+Run the pilot search, calibrate the rubric, verify repository links and register schemas, obtain human acceptance, then tag v0.1.0 before main mapping.
