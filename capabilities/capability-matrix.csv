@@ -1,1 +1,1 @@
-capability_id,evidence_ids,method,tool_version,semantic_domain,granularity,scope,requirements,requirement_evidence,support,automation,formalization,soundness,completeness,scalability,traceability,composability,v1,v2,v3,v4,v5,v6,v7,l5_rationale,verification_readiness,status
+capability_id,evidence_ids,method,tool_version,semantic_domain,granularity,scope,semantic_coverage,semantic_correctness,formalization,machine_interpretability,analyzability,transformability,verifiability,scalability,assumptions,limitations,status

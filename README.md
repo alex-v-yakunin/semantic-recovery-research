@@ -12,9 +12,10 @@ The research focuses on recovering software semantics in a form suitable for aut
 4. What correctness, completeness and scalability guarantees exist, under which assumptions?
 5. Which scientific and engineering problems remain unresolved?
 6. Which gaps justify further R&D rather than adoption or integration of existing solutions?
+7. To what extent can existing semantic recovery methods produce machine-interpretable, formally defined representations of legacy software semantics suitable for automated transformation and equivalence verification?
 
 ## Scope
-Legacy software, including mainframe and distributed applications; computational, data, state, business-rule, transactional, interaction, error and temporal/concurrency semantics. Transformation and equivalence verification define downstream requirements, not a predetermined architecture. Verification readiness (L5) is a working assessment concept, not a standard or research goal.
+Legacy software, including mainframe and distributed applications; computational, data, state, business-rule, transactional, interaction, error and temporal/concurrency semantics. Transformation and equivalence verification define downstream requirements, not a predetermined architecture. Verification readiness is a research dimension, not a predefined maturity level. No particular semantic representation is assumed.
 
 ## Research outputs
 - [State of the Art Report](reports/state-of-the-art.md) — first substantive deliverable.
