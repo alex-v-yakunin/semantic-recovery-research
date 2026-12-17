@@ -43,12 +43,6 @@ The research covers legacy software, including mainframe and distributed applica
 
 The primary scope includes recovery methods, semantic representations, and assessment of recovery correctness and completeness. Software transformation and equivalence verification are potential downstream uses and sources of requirements. The design of transformation and verification engines is outside the initial scope. The research does not assume a particular architecture or semantic representation.
 
-### Research context and boundaries
-
-![Research context: legacy system evidence informs semantic recovery, whose representations may support transformation and equivalence verification.](assets/research-context.svg)
-
-The diagram illustrates potential downstream uses, not mandatory processing stages. Different representations may serve different uses. Recovery correctness does not establish target-system equivalence by itself.
-
 ## Research outputs
 
 - [State-of-the-art report](reports/state-of-the-art.md): the first substantive deliverable.
