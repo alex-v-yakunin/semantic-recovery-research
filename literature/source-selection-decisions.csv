@@ -1,0 +1,52 @@
+decision_id,source_id_or_url,decision,rationale
+D001,S001,Include,Taxonomy article; relevant to IQ1; IQ3; evidence restricted to Abstract and definition excerpt
+D002,S002,Include,Theory article; relevant to IQ2; IQ6; evidence restricted to Metadata and introductory excerpt via lecture reproduction; publisher open failed
+D003,S003,Include,Theory article; relevant to IQ2; IQ5; evidence restricted to Primary text excerpts
+D004,S004,Include,Theory conference paper; relevant to IQ2; IQ3; IQ5; IQ6; evidence restricted to Author summary with section descriptions
+D005,S005,Include,Theory article; relevant to IQ2; IQ5; evidence restricted to Publisher abstract
+D006,S006,Include,Methods article; relevant to IQ2; IQ3; IQ6; evidence restricted to Bibliographic record and short abstract excerpt
+D007,S007,Include,Review article; relevant to IQ3; IQ6; evidence restricted to Author PDF abstract excerpt plus DBLP
+D008,S008,Include,Methods article; relevant to IQ3; IQ4; IQ6; evidence restricted to Primary abstract excerpt; mirror link may be unstable
+D009,S009,Include,Methods article; relevant to IQ3; IQ4; IQ5; IQ7; evidence restricted to Author institution abstract
+D010,S010,Include,Empirical article; relevant to IQ3; IQ4; IQ5; IQ6; evidence restricted to Author abstract
+D011,S011,Include,Methods conference paper; relevant to IQ1; IQ3; IQ4; IQ5; evidence restricted to Author institution abstract
+D012,S012,Include,Theory article; relevant to IQ2; IQ3; IQ6; evidence restricted to Publisher abstract
+D013,S013,Include,Theory article; relevant to IQ2; IQ6; evidence restricted to Primary abstract excerpt
+D014,S014,Include,Tool/method conference paper; relevant to IQ1; IQ3; IQ5; IQ7; evidence restricted to Primary abstract and introduction excerpt
+D015,S015,Include,Industrial case paper; relevant to IQ3; IQ4; IQ7; evidence restricted to Primary abstract and introduction excerpt
+D016,S016,Include,Tool paper; relevant to IQ3; IQ4; IQ5; IQ7; evidence restricted to Primary abstract excerpt via mirror
+D017,S017,Include,Industrial conference paper; relevant to IQ3; IQ4; IQ6; IQ7; IQ8; evidence restricted to Full text accessed; sections 1–5 inspected
+D018,S018,Include,Case conference paper; relevant to IQ3; IQ4; IQ5; IQ7; evidence restricted to Institutional abstract
+D019,S019,Include,Academic monograph; relevant to IQ3; IQ4; IQ5; evidence restricted to Author book overview and chapter list
+D020,S020,Include,Tertiary review; relevant to IQ1; IQ3; IQ8; evidence restricted to Publisher abstract and conclusion excerpts
+D021,S021,Include,Verification conference paper; relevant to IQ2; IQ7; IQ8; evidence restricted to Author abstract
+D022,S022,Include,Verification conference paper; relevant to IQ2; IQ5; IQ7; IQ8; evidence restricted to Primary first-page excerpt; full PDF open failed
+D023,S023,Include,Empirical conference paper; relevant to IQ3; IQ6; IQ7; evidence restricted to Full HTML available; abstract and experiment summary inspected
+D024,S024,Include,Tool demonstration; relevant to IQ3; IQ4; IQ6; IQ7; IQ8; evidence restricted to Author institution abstract
+D025,S025,Include,Benchmark conference paper; relevant to IQ3; IQ5; IQ6; IQ8; evidence restricted to Publisher abstract and metadata
+D026,S026,Include,"Survey article; relevant to IQ1; IQ3; IQ4; IQ6; IQ8; evidence restricted to Full HTML accessed; abstract and sections 1–2, 4.5 excerpts inspected"
+D027,S027,Include,Survey monograph; relevant to IQ1; IQ3; IQ5; IQ7; evidence restricted to Author institution abstract
+D028,S028,Include,Industrial conference paper; relevant to IQ3; IQ6; IQ7; IQ8; evidence restricted to Author institution abstract
+D029,S029,Include,Industrial conference paper; relevant to IQ3; IQ6; IQ7; IQ8; evidence restricted to Author institution abstract
+D030,https://cse.hkust.edu.hk/pg/defenses/Summer26/qzhangdh-15-06-2026.html,Supplementary terminology lead,"Defense announcement, not a peer-reviewed paper; not used as scientific result"
+D031,https://research.rug.nl/en/publications/artificial-intelligence-for-source-code-understanding-tasks-a-sys/,Defer,Relevant mapping study surfaced; opening failed; not extracted in this cycle
+D032,https://www.mefyi.com/papers/proof-carrying-modernization/,Defer,Secondary preprint listing; original publication not verified
+D033,https://onlinelibrary.wiley.com/doi/10.1002/spe.3364,Deduplicate,Same publication as S020
+D034,https://dblp.org/rec/journals/cacm/Vaandrager17.html,Defer,Relevant model learning overview; metadata only; use S012 and S017 for evidence
+D035,https://coaa.istic.ac.cn/openjournal/periodicalArticle/0120260905091786,Supplementary terminology lead,"Explicit use of binary code semantic recovery; title and abstract accessible, review status not audited"
+D036,S030,Include,"Research article; IQ2; IQ3; IQ6; IQ7; IQ8; Manuscript HTML excerpts, sections 2–3 inspected; publisher abstract checked"
+D037,S031,Include,Research article; IQ2; IQ3; IQ5; IQ7; IQ8; Full publisher HTML accessible; abstract and introduction inspected
+D038,S032,Include,Seminar report; IQ1; IQ3; IQ7; Publisher abstract and metadata inspected
+D039,S033,Include,"Review article; IQ3; IQ7; IQ8; Full publisher HTML accessible; abstract, section 4.2.1, Table 2 entries and reference lead inspected"
+D040,S034,Include,"Review article; IQ1; IQ2; IQ3; IQ6; IQ7; IQ8; Full PDF accessible; pp. 86, 88, 92–93 and references inspected"
+D041,S035,Include,"Conference paper; IQ3; IQ6; IQ7; IQ8; Version-of-record PDF accessible; abstract and pp. 76, 79–80 inspected"
+D042,S036,Include,Historical research article; IQ1; IQ2; Full author PDF accessible; opening page inspected
+D043,S037,Include,Research article; IQ2; IQ4; IQ6; IQ7; Author-posted abstract and metadata; full text not inspected
+D044,S038,Include,Foundational conference paper; IQ2; IQ4; IQ6; IQ7; Full PDF accessible; p. 144 inspected
+D045,S034,Reassess,Supersedes D034: full text now accessed; forward link to S017 confirmed
+D046,S002,Reassess,Retain as foundational; AMS PDF inaccessible; theorem statement only
+D047,S024,Reassess,Retain at abstract-level; no full metric appraisal
+D048,S029,Reassess,Retain as author-reported judge-based evaluation only
+D049,S015,Reassess,Selected primary passages verified; no universal guarantee
+D050,S016,Reassess,Retain as bibliographic-only tool paper; withdraw substantive method attribution; mirror mislabeled
+D051,S039,Include,Distinct framework paper; DOI and pages verified via DBLP; method and limitations checked against author manuscript text

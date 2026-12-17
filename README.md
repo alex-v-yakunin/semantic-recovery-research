@@ -66,6 +66,8 @@ Decisions may differ by capability and scope. The research does not assume that 
 
 ## Status
 
-Literature investigation is the next activity. No research findings have been validated.
+Research Cycle 01 — Scientific Foundations and Research Field Mapping is complete, including evidence strengthening and revision (revision 2). The [report](reports/state-of-the-art.md) and [supporting research data](literature/) contain provisional research findings. Human validation is pending. No research findings have been validated.
+
+See the [revision notes](reports/cycle-01-revision-notes.md) for limitations and review dispositions.
 
 Public repository: use appropriately licensed public or synthetic material only. Never publish confidential client or employer assets.

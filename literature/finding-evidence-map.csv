@@ -1,0 +1,112 @@
+claim_id,evidence_id,source_id,locator,status
+F01,E001,S001,"p. 15, Reverse engineering",Researcher synthesis; human validation pending
+F01,E030,S001,"p. 15, Design recovery",Researcher synthesis; human validation pending
+F01,E014,S014,Abstract and section 1,Researcher synthesis; human validation pending
+F01,E026,S026,Abstract; sections 1 and 2,Researcher synthesis; human validation pending
+F01,E048,S032,Publisher abstract,Researcher synthesis; human validation pending
+F01,E050,S034,"p. 88, Mealy Machines; right column",Researcher synthesis; human validation pending
+F02,E004,S004,"p. 238, sections 1–2; author summary sections 5–9",Scoped support; human validation pending
+F02,E010,S010,"p. 99, Introduction",Scoped support; human validation pending
+F02,E012,S012,"pp. 87, 97; Theorem 6",Scoped support; human validation pending
+F02,E017,S017,"section 4.5, Table 6",Scoped support; human validation pending
+F02,E024,S024,"IBM institutional abstract, ICSE 2025 demo",Scoped support; human validation pending
+F02,E032,S010,"section 5.2, p. 111",Scoped support; human validation pending
+F03,E002,S002,"Introduction, p. 358",Scoped support; human validation pending
+F03,E012,S012,"pp. 87, 97; Theorem 6",Scoped support; human validation pending
+F03,E013,S013,"Abstract, p. 447",Scoped support; human validation pending
+F03,E050,S034,"p. 88, Mealy Machines; right column",Scoped support; human validation pending
+F04,E034,S017,"section 1, Fig. 1 and step 4, PDF p. 3",Scoped support; human validation pending
+F04,E021,S021,Abstract,Scoped support; human validation pending
+F04,E037,S022,"section 1, PDF p. 1",Scoped support; human validation pending
+F04,E038,S022,"abstract, PDF p. 1",Scoped support; human validation pending
+F04,E044,S030,"sections 2.1–2.2, rule PROC-P-EQ and examples",Scoped support; human validation pending
+F04,E045,S030,"section 3.1, CBMC; section 3.3 algorithm",Scoped support; human validation pending
+F04,E046,S031,"Introduction, relational judgment definition",Scoped support; human validation pending
+F04,E047,S031,"Introduction, product construction",Scoped support; human validation pending
+F05,E017,S017,"section 4.5, Table 6",Scoped support; human validation pending
+F05,E035,S017,"section 4.5, Table 6, PDF p. 11",Scoped support; human validation pending
+F05,E036,S017,"section 5, PDF pp. 11–12",Scoped support; human validation pending
+F05,E024,S024,"IBM institutional abstract, ICSE 2025 demo",Scoped support; human validation pending
+F05,E028,S028,Abstract,Scoped support; human validation pending
+F05,E029,S029,"IBM institutional abstract, ICSE 2026",Scoped support; human validation pending
+F05,E043,S029,"IBM institutional abstract, ICSE 2026",Scoped support; human validation pending
+F05,E052,S035,"pp. 76, 79–80, sections 4.3–4.4",Scoped support; human validation pending
+F06,E034,S017,"section 1, Fig. 1 and step 4, PDF p. 3",Researcher synthesis; human validation pending
+F06,E036,S017,"section 5, PDF pp. 11–12",Researcher synthesis; human validation pending
+F06,E040,S025,"section 7, p. 22000",Researcher synthesis; human validation pending
+F06,E041,S025,"section 7, p. 22000",Researcher synthesis; human validation pending
+F06,E042,S025,"section 7, p. 22000",Researcher synthesis; human validation pending
+F06,E044,S030,"sections 2.1–2.2, rule PROC-P-EQ and examples",Researcher synthesis; human validation pending
+F06,E045,S030,"section 3.1, CBMC; section 3.3 algorithm",Researcher synthesis; human validation pending
+F06,E046,S031,"Introduction, relational judgment definition",Researcher synthesis; human validation pending
+F06,E047,S031,"Introduction, product construction",Researcher synthesis; human validation pending
+F06,E050,S034,"p. 88, Mealy Machines; right column",Researcher synthesis; human validation pending
+F06,E051,S034,"p. 93, Register automata",Researcher synthesis; human validation pending
+F06,E054,S037,Author-posted abstract,Researcher synthesis; human validation pending
+F06,E055,S038,"p. 144, abstract and introduction",Researcher synthesis; human validation pending
+G01,E004,S004,"p. 238, sections 1–2; author summary sections 5–9",Researcher synthesis; human validation pending
+G01,E012,S012,"pp. 87, 97; Theorem 6",Researcher synthesis; human validation pending
+G01,E034,S017,"section 1, Fig. 1 and step 4, PDF p. 3",Researcher synthesis; human validation pending
+G01,E037,S022,"section 1, PDF p. 1",Researcher synthesis; human validation pending
+G01,E044,S030,"sections 2.1–2.2, rule PROC-P-EQ and examples",Researcher synthesis; human validation pending
+G01,E045,S030,"section 3.1, CBMC; section 3.3 algorithm",Researcher synthesis; human validation pending
+G01,E046,S031,"Introduction, relational judgment definition",Researcher synthesis; human validation pending
+G01,E047,S031,"Introduction, product construction",Researcher synthesis; human validation pending
+G02,E015,S015,Abstract and section 1,Researcher synthesis; human validation pending
+G02,E057,S039,Sections IV–V; Fig. 3,Researcher synthesis; human validation pending
+G02,E024,S024,"IBM institutional abstract, ICSE 2025 demo",Researcher synthesis; human validation pending
+G03,E054,S037,Author-posted abstract,Researcher synthesis; human validation pending
+G03,E055,S038,"p. 144, abstract and introduction",Researcher synthesis; human validation pending
+G03,E034,S017,"section 1, Fig. 1 and step 4, PDF p. 3",Researcher synthesis; human validation pending
+G03,E028,S028,Abstract,Researcher synthesis; human validation pending
+G04,E025,S025,Abstract; section 4.3; section 6,Researcher synthesis; human validation pending
+G04,E040,S025,"section 7, p. 22000",Researcher synthesis; human validation pending
+G04,E041,S025,"section 7, p. 22000",Researcher synthesis; human validation pending
+G04,E042,S025,"section 7, p. 22000",Researcher synthesis; human validation pending
+G04,E029,S029,"IBM institutional abstract, ICSE 2026",Researcher synthesis; human validation pending
+G04,E043,S029,"IBM institutional abstract, ICSE 2026",Researcher synthesis; human validation pending
+G05,E035,S017,"section 4.5, Table 6, PDF p. 11",Researcher synthesis; human validation pending
+G05,E036,S017,"section 5, PDF pp. 11–12",Researcher synthesis; human validation pending
+G05,E051,S034,"p. 93, Register automata",Researcher synthesis; human validation pending
+G05,E023,S023,Abstract and introduction,Researcher synthesis; human validation pending
+G05,E029,S029,"IBM institutional abstract, ICSE 2026",Researcher synthesis; human validation pending
+G06,E008,S008,"Abstract, p. 352",Researcher synthesis; human validation pending
+G06,E009,S009,Abstract,Researcher synthesis; human validation pending
+G06,E057,S039,Sections IV–V; Fig. 3,Researcher synthesis; human validation pending
+G06,E034,S017,"section 1, Fig. 1 and step 4, PDF p. 3",Researcher synthesis; human validation pending
+F02,E057,S039,Sections IV–V; Fig. 3,Researcher synthesis; human validation pending
+F02,E059,S039,Sections VIII–X,Researcher synthesis; human validation pending
+F05,E056,S015,Section 1; Appendix 4,Researcher synthesis; human validation pending
+F05,E059,S039,Sections VIII–X,Researcher synthesis; human validation pending
+G02,E059,S039,Sections VIII–X,Researcher synthesis; human validation pending
+G03,E056,S015,Section 1; Appendix 4,Researcher synthesis; human validation pending
+G06,E058,S039,"Section IV, traceability discussion",Researcher synthesis; human validation pending
+IQ1,E001,S001,"p. 15, Reverse engineering",Researcher synthesis; human validation pending
+IQ1,E030,S001,"p. 15, Design recovery",Researcher synthesis; human validation pending
+IQ1,E048,S032,Publisher abstract,Researcher synthesis; human validation pending
+IQ2,E004,S004,"p. 238, sections 1–2; author summary sections 5–9",Researcher synthesis; human validation pending
+IQ2,E012,S012,"pp. 87, 97; Theorem 6",Researcher synthesis; human validation pending
+IQ2,E053,S036,"Opening page, author PDF",Researcher synthesis; human validation pending
+IQ3,E014,S014,Abstract and section 1,Researcher synthesis; human validation pending
+IQ3,E046,S031,"Introduction, relational judgment definition",Researcher synthesis; human validation pending
+IQ3,E048,S032,Publisher abstract,Researcher synthesis; human validation pending
+IQ3,E057,S039,Sections IV–V; Fig. 3,Researcher synthesis; human validation pending
+IQ4,E032,S010,"section 5.2, p. 111",Researcher synthesis; human validation pending
+IQ4,E050,S034,"p. 88, Mealy Machines; right column",Researcher synthesis; human validation pending
+IQ4,E056,S015,Section 1; Appendix 4,Researcher synthesis; human validation pending
+IQ4,E057,S039,Sections IV–V; Fig. 3,Researcher synthesis; human validation pending
+IQ5,E037,S022,"section 1, PDF p. 1",Researcher synthesis; human validation pending
+IQ5,E050,S034,"p. 88, Mealy Machines; right column",Researcher synthesis; human validation pending
+IQ5,E058,S039,"Section IV, traceability discussion",Researcher synthesis; human validation pending
+IQ6,E034,S017,"section 1, Fig. 1 and step 4, PDF p. 3",Researcher synthesis; human validation pending
+IQ6,E038,S022,"abstract, PDF p. 1",Researcher synthesis; human validation pending
+IQ6,E054,S037,Author-posted abstract,Researcher synthesis; human validation pending
+IQ6,E059,S039,Sections VIII–X,Researcher synthesis; human validation pending
+IQ7,E035,S017,"section 4.5, Table 6, PDF p. 11",Researcher synthesis; human validation pending
+IQ7,E044,S030,"sections 2.1–2.2, rule PROC-P-EQ and examples",Researcher synthesis; human validation pending
+IQ7,E052,S035,"pp. 76, 79–80, sections 4.3–4.4",Researcher synthesis; human validation pending
+IQ7,E056,S015,Section 1; Appendix 4,Researcher synthesis; human validation pending
+IQ8,E034,S017,"section 1, Fig. 1 and step 4, PDF p. 3",Researcher synthesis; human validation pending
+IQ8,E044,S030,"sections 2.1–2.2, rule PROC-P-EQ and examples",Researcher synthesis; human validation pending
+IQ8,E050,S034,"p. 88, Mealy Machines; right column",Researcher synthesis; human validation pending
+IQ8,E059,S039,Sections VIII–X,Researcher synthesis; human validation pending
