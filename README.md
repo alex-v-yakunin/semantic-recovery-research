@@ -1,49 +1,69 @@
 # Semantic Recovery Research
 
-## Problem Statement
-Legacy modernization requires understanding and preserving relevant software semantics while transforming existing implementations into new technological and architectural environments. These semantics may be implicit in source code, data structures, runtime behavior, external dependencies, and operational environments.
+## Problem statement
 
-It remains unclear to what extent existing methods can recover these semantics automatically, represent them explicitly, and provide sufficient evidence of their correctness and completeness. This research investigates these capabilities and limitations to identify unresolved scientific and engineering problems.
+Legacy modernization requires the preservation of relevant software semantics across changes in technology and architecture.
 
-## Working Definition
-Semantic recovery is the process of deriving explicit representations of the meaning and behavior of an existing software system from available implementation artifacts, runtime observations, and environmental knowledge. Recovered representations may capture different semantic aspects, levels of abstraction, and degrees of correctness and completeness. This working definition is subject to refinement through literature analysis.
+Information about these semantics may be distributed across implementation artifacts, runtime observations, data, external dependencies, and operational environments.
 
-## Research Goal
-Investigate the state of the art in automated semantic recovery of legacy software systems to identify existing capabilities, fundamental limitations, engineering gaps, and opportunities for further research and development.
+This research investigates the extent to which existing methods can recover these semantics, represent them explicitly, and establish the correctness and completeness of the recovered representations within defined boundaries.
 
-Determine whether new methods, technologies, or integrated solutions are needed to enable semantic recovery suitable for automated software transformation and formal equivalence verification at industrial scale.
+## Working definition
 
-## Research Questions
-**PRQ:** To what extent can existing methods automatically recover legacy software semantics in representations suitable for software transformation and formal equivalence verification, and what limitations remain unresolved?
+Semantic recovery is the process of deriving explicit representations of the semantics of an existing software system from implementation artifacts, runtime observations, and environmental knowledge.
 
-- RQ1: What semantic aspects can be recovered?
+Semantic recovery primarily concerns implemented semantics: the meaning and behavior of the existing implementation under defined environmental assumptions. Runtime observations provide evidence of implemented semantics but may not reveal them completely. Intended semantics may require additional domain knowledge and independent evidence.
+
+Recovered representations may differ in semantic coverage, abstraction, correctness, and completeness. This working definition is subject to refinement through literature analysis.
+
+## Research goal
+
+Investigate the state of the art in automated semantic recovery of legacy software systems.
+
+Identify existing capabilities, established limitations, unresolved scientific and engineering problems, and candidate R&D opportunities.
+
+Determine whether existing methods can support automated software transformation and formal equivalence verification under industrial conditions, and whether additional research or engineering development is justified.
+
+## Research questions
+
+**PRQ:** To what extent can existing methods automatically recover legacy software semantics in representations suitable for software transformation and formal equivalence verification?
+
+- RQ1: What semantic aspects can existing methods recover?
 - RQ2: What recovery methods and techniques exist?
-- RQ3: What semantic representations are used?
+- RQ3: What semantic representations do these methods use or produce?
 - RQ4: What tools and technologies implement these methods?
 - RQ5: What correctness and completeness guarantees exist, and under which assumptions?
-- RQ6: What are the scalability and practical applicability limitations?
+- RQ6: What evidence establishes industrial applicability and scalability, and what limitations remain?
 - RQ7: What scientific and engineering problems remain unresolved?
-- RQ8: Which unresolved problems represent promising R&D opportunities?
+- RQ8: Which unresolved problems justify further R&D?
 
 ## Scope
-Legacy software, including mainframe and distributed applications; computational, data, state, business-rule, transactional, interaction, error and temporal/concurrency semantics. The primary scope includes recovery methods, representations and verification of recovery correctness. Transformation and equivalence verification are downstream consumers and sources of requirements; designing their engines is outside the initial scope. No particular architecture or semantic representation is assumed.
 
-### Research Context and Boundaries
+The research covers legacy software, including mainframe and distributed applications. It considers computational, data, state, business rule, transactional, interaction, error, temporal, and concurrency semantics.
+
+The primary scope includes recovery methods, semantic representations, and assessment of recovery correctness and completeness. Software transformation and equivalence verification are potential downstream uses and sources of requirements. The design of transformation and verification engines is outside the initial scope. The research does not assume a particular architecture or semantic representation.
+
+### Research context and boundaries
 
 ![Research context: legacy system evidence informs semantic recovery, whose representations may support transformation and equivalence verification.](assets/research-context.svg)
 
-The diagram illustrates potential downstream uses, not mandatory processing stages. Different representations may serve different uses; recovery correctness does not itself establish target-system equivalence.
+The diagram illustrates potential downstream uses, not mandatory processing stages. Different representations may serve different uses. Recovery correctness does not establish target-system equivalence by itself.
 
 ## Research outputs
-- [State of the Art Report](reports/state-of-the-art.md) — first substantive deliverable.
-- Capability landscape: methods, representations, tools and evidence.
-- Gap catalog: limitations, counterevidence and unresolved problems.
-- R&D opportunities: justified hypotheses and subsequent experiments.
 
-## R&D Decision Outcomes
-Distinguish adoption of existing methods (Adopt), combination of existing capabilities (Integrate), extension of existing methods (Extend), development of new methods (Invent), or deferral where evidence, feasibility or value is insufficient (Defer). Outcomes may differ by capability and scope; a new platform is not a predetermined outcome.
+- [State-of-the-art report](reports/state-of-the-art.md): the first substantive deliverable.
+- Capability landscape: methods, representations, tools, and supporting evidence.
+- Gap catalog: limitations, counterevidence, evidence gaps, and unresolved problems.
+- Candidate R&D opportunities: evidence-based hypotheses and, where justified, subsequent experiments.
+
+## R&D decision outcomes
+
+Distinguish between adoption of existing methods (Adopt), combination of existing capabilities (Integrate), extension of existing methods (Extend), development of new methods (Invent), and deferral when evidence, feasibility, or value is insufficient (Defer).
+
+Decisions may differ by capability and scope. The research does not assume that a new platform is necessary.
 
 ## Working material
+
 - [Research approach](research/approach.md)
 - [Literature and evidence](literature/)
 - [Capability matrix](capabilities/capability-matrix.csv)
@@ -51,6 +71,7 @@ Distinguish adoption of existing methods (Adopt), combination of existing capabi
 - [Contribution guidelines](CONTRIBUTING.md)
 
 ## Status
-Begin literature investigation. No validated research findings yet. Superseded governance documents remain in Git history.
 
-Public repository: use appropriately licensed public or synthetic material only; never publish confidential client or employer assets.
+Literature investigation is the next activity. No research findings have been validated.
+
+Public repository: use appropriately licensed public or synthetic material only. Never publish confidential client or employer assets.
